@@ -59,3 +59,11 @@ hr,.border-bottom,.border-top{border-color:rgba(0,0,0,.08) !important;}
 @media (max-width:760px){.menu-category-header h4,.menu-category-header .h4{font-size:1.35rem;}.card-title{font-size:1.05rem;}.navbar-brand img{height:32px !important;}}
 @media (prefers-reduced-motion:reduce){.menu-item:hover .card{transform:none;}}
 .navbar-toggler svg,.navbar-toggler svg *{fill:#fff !important;}
+.navbar-toggler svg,.navbar-toggler svg *{fill:#fff !important;}
+/* karty: ciemne, półprzezroczyste drewno zamiast bieli */
+.menu-item .card,.card{background:rgba(36,26,19,.72) !important;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid rgba(201,154,91,.22) !important;}
+.card-title{color:#f7f1e6 !important;}
+.card-text{color:rgba(247,241,230,.7) !important;}
+.price,.price-bottom{color:#e0b77a !important;}
+svg.image-svg rect{fill:rgba(255,255,255,.06) !important;}
+svg.image-svg path{fill:rgba(247,241,230,.55) !important;}
