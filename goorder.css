@@ -71,3 +71,11 @@ svg.image-svg path{fill:rgba(247,241,230,.55) !important;}
 .menu-item .card,.card{background:rgba(26,18,13,.85) !important;}
 [id^=category-DINE_IN-3] .menu-item .card-img>div:has(img){background:#7a5a3e !important;border-radius:10px;}
 [id^=category-DINE_IN-3] .menu-item .card-img img{mix-blend-mode:multiply;border-color:transparent !important;}
+/* glass view: karty przezroczyste z rozmyciem, napoje na jasnym szkle */
+html body .menu-item .card,html body .card{background:rgba(255,255,255,.10) !important;backdrop-filter:blur(14px) saturate(140%) !important;-webkit-backdrop-filter:blur(14px) saturate(140%) !important;border:1px solid rgba(255,255,255,.22) !important;box-shadow:0 8px 24px rgba(0,0,0,.30) !important;}
+html body .card-title{color:#fff !important;text-shadow:0 1px 2px rgba(0,0,0,.5);}
+html body .card-text{color:rgba(255,255,255,.8) !important;}
+html body .price,html body .price-bottom{color:#f0c98a !important;text-shadow:0 1px 2px rgba(0,0,0,.5);}
+html body [id^=category-DINE_IN-3] .menu-item .card-img>div:has(img){background:linear-gradient(135deg,rgba(255,255,255,.35) 0%,rgba(255,255,255,0) 55%),#a8927c !important;border-radius:10px;}
+html body [id^=category-DINE_IN-3] .menu-item .card-img img{mix-blend-mode:multiply;border-color:transparent !important;}
+html body svg.image-svg rect{fill:rgba(255,255,255,.12) !important;}
