@@ -67,3 +67,7 @@ hr,.border-bottom,.border-top{border-color:rgba(0,0,0,.08) !important;}
 .price,.price-bottom{color:#e0b77a !important;}
 svg.image-svg rect{fill:rgba(255,255,255,.06) !important;}
 svg.image-svg path{fill:rgba(247,241,230,.55) !important;}
+/* ciemniejsze karty + napoje: biel ze zdjęć zamieniona na brąz (multiply) */
+.menu-item .card,.card{background:rgba(26,18,13,.85) !important;}
+[id^=category-DINE_IN-3] .menu-item .card-img>div:has(img){background:#7a5a3e !important;border-radius:10px;}
+[id^=category-DINE_IN-3] .menu-item .card-img img{mix-blend-mode:multiply;border-color:transparent !important;}
