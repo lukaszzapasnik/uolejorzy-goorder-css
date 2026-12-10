@@ -1,0 +1,60 @@
+/* Gospoda U Olejorzy — GoOrder (sklep V3) */
+@import url('https://fonts.googleapis.com/css2?family=Alegreya+SC:wght@500;700&family=Open+Sans:wght@400;600;700&display=swap');
+:root{
+  --uo-wood:#2b1f17;--uo-wood-2:#4a3526;--uo-cream:#f7f1e6;--uo-paper:rgba(252,248,241,.96);
+  --uo-text:#2e2620;--uo-muted:#6f6257;--uo-red:#a3302a;--uo-red-dark:#82231f;--uo-gold:#c99a5b;--uo-radius:14px;
+  --uo-img1:url('https://lukaszzapasnik.github.io/uolejorzy-goorder-css/img/tlo1.jpg');
+  --uo-img2:url('https://lukaszzapasnik.github.io/uolejorzy-goorder-css/img/tlo2.jpg');
+  --uo-img3:url('https://lukaszzapasnik.github.io/uolejorzy-goorder-css/img/tlo3.jpg');
+}
+html{background:var(--uo-wood) !important;}
+body,.App,.main,.main-content,.menu-page{background:transparent !important;}
+html::before,html::after,body::before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;background-size:cover;background-position:center;background-repeat:no-repeat;opacity:0;animation:uo-fade 24s infinite;will-change:opacity;}
+html::before{background-image:var(--uo-img1);animation-delay:0s;}
+html::after{background-image:var(--uo-img2);animation-delay:8s;}
+body::before{background-image:var(--uo-img3);animation-delay:16s;}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,rgba(20,14,10,.55) 0%,rgba(20,14,10,.35) 40%,rgba(20,14,10,.6) 100%);}
+@keyframes uo-fade{0%{opacity:0}6%{opacity:1}33%{opacity:1}40%{opacity:0}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){html::before{animation:none;opacity:1}html::after,body::before{animation:none;opacity:0}}
+body,.card,.card-text,.form-control,.nav-link,.btn,input,select,textarea{font-family:'Open Sans',system-ui,sans-serif !important;color:var(--uo-text);}
+h1,h2,h3,h4,.h4,.card-title,.menu-category-header h4,.menu-category-header .h4,.offcanvas-title{font-family:'Alegreya SC',Georgia,serif !important;letter-spacing:.02em;}
+a{color:var(--uo-red);}
+a:hover{color:var(--uo-red-dark);}
+.navbar{background:rgba(32,23,17,.82) !important;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.08);}
+.navbar-brand img{content:url('https://lukaszzapasnik.github.io/uolejorzy-goorder-css/img/logo.png');height:40px !important;width:auto !important;max-width:220px;object-fit:contain;}
+.navbar .btn-icon,.navbar .btn-icon svg,.navbar .nav-link,.navbar button{color:#fff !important;fill:#fff;}
+.navbar .btn-icon:hover{background:rgba(255,255,255,.12) !important;}
+.hero{background:transparent !important;}
+.hero-bg,.hero-bg-image{display:none !important;}
+.hero-content{background:transparent !important;}
+.big-image-container img,.big-image-container{border-radius:var(--uo-radius) !important;box-shadow:0 18px 40px rgba(0,0,0,.45);}
+.hero-content .description{color:#fff !important;text-shadow:0 1px 3px rgba(0,0,0,.7);font-size:1rem;line-height:1.55;}
+.form-control,input[type=text],input[type=search],input[type=tel],input[type=email],select,textarea{background:var(--uo-paper) !important;border:1px solid rgba(0,0,0,.08) !important;border-radius:999px !important;color:var(--uo-text) !important;}
+.form-control::placeholder{color:var(--uo-muted);}
+.form-control:focus{box-shadow:0 0 0 3px rgba(163,48,42,.35) !important;border-color:var(--uo-red) !important;}
+.nav-categories-wrapper,.nav-tabs-top{background:transparent !important;}
+.nav-tabs-top .nav-link{color:#fff !important;text-shadow:0 1px 3px rgba(0,0,0,.8);font-weight:600;}
+.nav-tabs-top .card-img img{border-radius:12px;border:2px solid transparent;transition:border-color .2s,transform .2s;}
+.nav-tabs-top .nav-item.active .card-img img{border-color:var(--uo-gold);}
+.nav-tabs-top .nav-item:hover .card-img img{transform:translateY(-2px);}
+.nav-tabs-top .nav-item.active .nav-link{color:var(--uo-gold) !important;}
+.sticky-inner-wrapper,.sticky-outer-wrapper.is-sticky .sticky-inner-wrapper{background:rgba(32,23,17,.9) !important;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 4px 14px rgba(0,0,0,.35);}
+.sticky-inner-wrapper .nav-link{text-shadow:none;}
+.menu-category-header h4,.menu-category-header .h4{color:#fff !important;font-size:1.6rem;text-shadow:0 2px 6px rgba(0,0,0,.7);}
+.menu-category-header a{color:#fff !important;opacity:.9;}
+.menu-category-header h4::after{content:"";display:block;width:56px;height:3px;margin-top:6px;border-radius:2px;background:var(--uo-red);}
+.menu-item .card,.card{background:var(--uo-paper) !important;border:none !important;border-radius:var(--uo-radius) !important;box-shadow:0 6px 18px rgba(0,0,0,.25);transition:transform .2s ease,box-shadow .2s ease;overflow:hidden;}
+.menu-item:hover .card{transform:translateY(-3px);box-shadow:0 12px 28px rgba(0,0,0,.35);}
+.card-title{color:var(--uo-wood) !important;font-size:1.15rem;}
+.card-text{color:var(--uo-muted) !important;}
+.price,.price-bottom{color:var(--uo-red) !important;font-weight:700 !important;}
+.menu-item .card img,.card-img img{border-radius:10px;}
+.rounded-icon,.rounded-icons-container .rounded-icon{background:var(--uo-red) !important;color:#fff !important;border-color:var(--uo-red) !important;}
+.btn-primary,.btn-success,.btn-add,.btn-checkout,button[type=submit]{background:var(--uo-red) !important;border-color:var(--uo-red) !important;color:#fff !important;border-radius:999px !important;font-weight:600;}
+.btn-primary:hover,.btn-success:hover,.btn-add:hover,.btn-checkout:hover,button[type=submit]:hover{background:var(--uo-red-dark) !important;border-color:var(--uo-red-dark) !important;}
+.badge,.cart-count{background:var(--uo-gold) !important;color:var(--uo-wood) !important;}
+.footer-store{background:rgba(32,23,17,.88) !important;border-top:1px solid rgba(255,255,255,.08);}
+.footer-store,.footer-store *{color:var(--uo-cream) !important;}
+hr,.border-bottom,.border-top{border-color:rgba(0,0,0,.08) !important;}
+@media (max-width:760px){.menu-category-header h4,.menu-category-header .h4{font-size:1.35rem;}.card-title{font-size:1.05rem;}.navbar-brand img{height:32px !important;}}
+@media (prefers-reduced-motion:reduce){.menu-item:hover .card{transform:none;}}
