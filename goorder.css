@@ -79,3 +79,4 @@ html body .price,html body .price-bottom{color:#f0c98a !important;text-shadow:0 
 html body [id^=category-DINE_IN-3] .menu-item .card-img>div:has(img){background:linear-gradient(135deg,rgba(255,255,255,.35) 0%,rgba(255,255,255,0) 55%),#a8927c !important;border-radius:10px;}
 html body [id^=category-DINE_IN-3] .menu-item .card-img img{mix-blend-mode:multiply;border-color:transparent !important;}
 html body svg.image-svg rect{fill:rgba(255,255,255,.12) !important;}
+html body .menu-item .card-body{padding:10px 12px 14px !important;}
