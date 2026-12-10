@@ -58,3 +58,4 @@ a:hover{color:var(--uo-red-dark);}
 hr,.border-bottom,.border-top{border-color:rgba(0,0,0,.08) !important;}
 @media (max-width:760px){.menu-category-header h4,.menu-category-header .h4{font-size:1.35rem;}.card-title{font-size:1.05rem;}.navbar-brand img{height:32px !important;}}
 @media (prefers-reduced-motion:reduce){.menu-item:hover .card{transform:none;}}
+.navbar-toggler svg,.navbar-toggler svg *{fill:#fff !important;}
