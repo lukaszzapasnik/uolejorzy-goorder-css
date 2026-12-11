@@ -105,3 +105,11 @@ html body .uo-kontakt-link{text-align:center;margin:4px 0 12px;}
 html body .uo-kontakt-link a{display:inline-block;padding:10px 22px;border-radius:999px;background:rgba(255,255,255,.10);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(240,201,138,.55);color:#f0c98a !important;font-family:'Alegreya SC',serif;font-weight:700;font-size:1.05rem;text-decoration:none !important;box-shadow:0 6px 18px rgba(0,0,0,.35);}
 html body .uo-kontakt-link a::before{content:"\1F4CD  ";}
 html body .uo-kontakt-link a:hover{background:rgba(240,201,138,.18);}
+/* przycisk Kontakt na dole strony, pod menu */
+html body .menu-page{display:flex !important;flex-direction:column;}
+html body .menu-page>.menu-container-with-gap:has(.menu-promos){display:contents !important;}
+html body .menu-page .menu-promos{order:99;margin:24px 0 40px;}
+html body .menu-page .hero{margin-bottom:16px;}
+/* przycisk "Wróć do menu" na stronie Kontakt */
+html body .page .uo-wroc{margin:8px 0 16px;}
+html body .page .uo-wroc a{display:inline-block;padding:8px 18px;border-radius:999px;background:rgba(255,255,255,.10);border:1px solid rgba(240,201,138,.55);text-decoration:none !important;font-family:'Alegreya SC',serif;}
