@@ -1,5 +1,5 @@
 /* Gospoda U Olejorzy — GoOrder (sklep V3) */
-@import url('https://fonts.googleapis.com/css2?family=Alegreya+SC:wght@500;700&family=Open+Sans:wght@400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Alegreya+SC:wght@500;700&family=Open+Sans:wght@400;600;700&family=Baloo+2:wght@700&display=swap');
 :root{
   --uo-wood:#2b1f17;--uo-wood-2:#4a3526;--uo-cream:#f7f1e6;--uo-paper:rgba(252,248,241,.96);
   --uo-text:#2e2620;--uo-muted:#6f6257;--uo-red:#a3302a;--uo-red-dark:#82231f;--uo-gold:#c99a5b;--uo-radius:14px;
@@ -83,3 +83,5 @@ html body .menu-item .card-body{padding:10px 12px 14px !important;}
 /* spokojniejsze tło: rozmycie, mniej nasycenia, mocniejsze przyciemnienie */
 html::before,html::after,body::before{filter:blur(5px) saturate(70%) brightness(.85) !important;transform:scale(1.04);}
 html body::after{background:linear-gradient(180deg,rgba(18,12,8,.68) 0%,rgba(18,12,8,.6) 40%,rgba(18,12,8,.75) 100%) !important;}
+/* opis pod banerem: czcionka zbliżona do szyldu gospody */
+html body .hero-content .description{font-family:'Baloo 2',sans-serif !important;font-weight:700 !important;font-style:italic;font-size:1.15rem !important;line-height:1.45 !important;letter-spacing:.02em;color:#f3e3c8 !important;text-shadow:0 2px 4px rgba(0,0,0,.7);}
