@@ -21,7 +21,7 @@ h1,h2,h3,h4,.h4,.card-title,.menu-category-header h4,.menu-category-header .h4,.
 a{color:var(--uo-red);}
 a:hover{color:var(--uo-red-dark);}
 .navbar{background:rgba(32,23,17,.82) !important;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.08);}
-.navbar-brand img{content:url('https://lukaszzapasnik.github.io/uolejorzy-goorder-css/img/logo.png');height:40px !important;width:auto !important;max-width:220px;object-fit:contain;}
+.navbar-brand img{content:url('https://lukaszzapasnik.github.io/uolejorzy-goorder-css/img/logo-gospoda.png');height:44px !important;width:auto !important;max-width:220px;object-fit:contain;}
 .navbar .btn-icon,.navbar .btn-icon svg,.navbar .nav-link,.navbar button{color:#fff !important;fill:#fff;}
 .navbar .btn-icon:hover{background:rgba(255,255,255,.12) !important;}
 .hero{background:transparent !important;}
