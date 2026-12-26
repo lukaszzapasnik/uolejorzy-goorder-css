@@ -124,3 +124,17 @@ html body::after{
   to{background-position:560px 1680px,-420px 1260px,300px 900px,0 0;}
 }
 @media (prefers-reduced-motion:reduce){html body::after{animation:none;}}
+
+/* śnieg zbierający się na kartach menu */
+html body .menu-item .card{position:relative;}
+html body .menu-item .card::before{
+  content:"";position:absolute;top:0;left:0;right:0;height:16px;z-index:3;pointer-events:none;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='16' preserveAspectRatio='none'%3E%3Cpath fill='white' fill-opacity='.93' d='M0 0H240V7C228 7 224 13 212 12S196 5 182 7S164 15 148 13S128 5 112 7S96 11 82 10S62 5 48 8S30 15 18 13S6 7 0 7Z'/%3E%3C/svg%3E") repeat-x top left/240px 16px;
+  transform-origin:top;transform:scaleY(0);
+  animation:uo-zaspa 45s ease-out 3s forwards;
+}
+html body .menu-item:nth-child(2n) .card::before{animation-duration:60s;background-position:90px 0;}
+html body .menu-item:nth-child(3n) .card::before{animation-duration:52s;background-position:170px 0;}
+@keyframes uo-zaspa{from{transform:scaleY(0);}to{transform:scaleY(1);}}
+html body .menu-item .card-body{padding-top:18px !important;}
+@media (prefers-reduced-motion:reduce){html body .menu-item .card::before{animation:none;transform:scaleY(.7);}}
