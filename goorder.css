@@ -158,3 +158,10 @@ html body .menu-item .card-body{padding-top:18px !important;}
   12%{opacity:1;}
   100%{transform:translateY(280px);opacity:0;}
 }
+
+/* widok całej kategorii ("Wszystkie") – ciemny, jak reszta sklepu */
+html body .modal .menu-category-items-modal-dialog .modal-content,html body .modal .menu-category-items-modal-dialog .modal-body,html body .modal .menu-category-items-modal-dialog .modal-header{background:#2b1f17 !important;color:#f3e3c8 !important;border-color:rgba(255,255,255,.12) !important;}
+html body .modal .menu-category-items-modal-dialog .modal-header *{color:#f3e3c8 !important;fill:#f3e3c8;}
+html body .modal .menu-category-items-modal-dialog .menu-item .card{background:#3a2b20 !important;border:1px solid rgba(201,154,91,.3) !important;}
+html body .modal .menu-category-items-modal-dialog .card-title{color:#fff !important;}
+html body .modal .menu-category-items-modal-dialog .price{color:#f0c98a !important;}
