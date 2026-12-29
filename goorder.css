@@ -165,3 +165,6 @@ html body .modal .menu-category-items-modal-dialog .modal-header *{color:#f3e3c8
 html body .modal .menu-category-items-modal-dialog .menu-item .card{background:#3a2b20 !important;border:1px solid rgba(201,154,91,.3) !important;}
 html body .modal .menu-category-items-modal-dialog .card-title{color:#fff !important;}
 html body .modal .menu-category-items-modal-dialog .price{color:#f0c98a !important;}
+
+/* menu tylko do oglądania (bez zamawiania) – zdjęcia w pełnym kolorze */
+html body .menu-items-not-available .menu-item .card-img>div,html body .menu-item-not-available .card-img>div{opacity:1 !important;}
